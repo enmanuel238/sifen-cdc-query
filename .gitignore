@@ -1,0 +1,7 @@
+*.p12
+*.pfx
+*.xlsx
+*.xls
+__pycache__/
+*.pyc
+.env
